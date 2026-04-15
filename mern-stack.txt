@@ -1,0 +1,3 @@
+MONGO_URL=mongodb+srv://thanuthanushreet557_db_user:mxnODn1PHecMTIeN@cluster0.va2vqtx.mongodb.net/test?retryWrites=true&w=majority
+PORT=3000
+JWT_SECRET=supersecretkey
